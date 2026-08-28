@@ -45,5 +45,5 @@ The programs use datasets such as:
 
 ## Author
 
-**Shivaani S**
+**S Shivaani**
 
